@@ -1,3 +1,5 @@
+"""Write the passive-aggressive coffee machine note to entry.txt."""
+
 import os
 from pathlib import Path
 
